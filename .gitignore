@@ -1,0 +1,14 @@
+node_modules/
+node_modules.broken/
+dist/
+build/
+*.log
+.env
+.env.local
+uploads/
+backend/uploads/
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
